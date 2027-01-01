@@ -1,120 +1,26 @@
 {
-
-"spider": "https://play.iptv365.org/欧歌/spider.jar",
-"warningText""",
+  "logo": "https://gimg0.baidu.com/gimg/app=2001&n=0&g=0n&fmt=jpeg&src=ogkk.nxog.fun/template/DYXS2/static/picture/play-logo.png",
+  "spider": "https://ncstatic-file.clewm.net/rsrc/2026/1231/19/f9e71f4d7f974e5295efb46191a7250b.jpg;md5;fce6ae2b1941af004b816f8854bf2042",
+  "warningText": ":\n📢",
+  "wallpaper": "http://127.0.0.1:9978/proxy?do=wallpaper",
   "danmaku": "http://127.0.0.1:9978/proxy?do=danmaku&name={name}&episode={episode}",
 
- "lives": [
 
- {
-      "name": "TV",
-      "type": 0,
-      "url": "https://raw.githubusercontent.com/iptviptv88/xx/refs/heads/main/tv",
-      "playerType": 1,
-      "ua": "okhttp/3.15",
-      "epg": "https://v.morefun.cn/diyp/epg.php",
-      "logo": "https://epg.112114.xyz/logo/{name}.png"
-    },
- {
-      "name": "新闻回播",
-      "type": 0,
-      "url": "http://stqznews.top/tv/tv.php",
-      "playerType": 1,
-      "ua": "okhttp/3.15",
-      "epg": "http://epg.112114.xyz/?ch={name}&date={date}",
-      "logo": "https://epg.112114.xyz/logo/{name}.png"
-    },
-    {
-      "name": "八仙",
-      "type": 0,
-      "url": "https://xn--cnq85d.nxog.top/m/tv/?ou=65",
-      "logo": "https://cdn.jsdmirror.com/gh/fanmingming/live@main/tv/{name}.png",
-      "playerType": 2,
-      "timeout": 10
-    }
-  ],
-
-
-
-
-  "sites": [
+ "sites": [
     {
       "key": "豆瓣2",
-      "name": "📢豆瓣热播丨小新",
+      "name": "📢万事顺意、喜气洋洋、阖家幸福、岁岁平安！",
       "type": 3,
       "api": "csp_Douban",
       "searchable": 0
     },
-
-  {
+    {
       "key": "豆瓣1",
-      "name": "📢❤豆瓣1❤",
+      "name": "📢❤1.1元旦快乐❤",
       "type": 3,
       "api": "csp_Douban",
       "searchable": 0
     },
-
-    {
-      "key": "热播影视",
-      "name": "💡热播｜影视",
-      "type": 3,
-      "api": "csp_AppRJ",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 0,
-      "ext": {
-        "url": "http://v.rbotv.cn"
-      }
-    },
-    {
-      "key": "农民影视",
-      "name": "💡农民｜影视",
-      "type": 3,
-      "api": "csp_Wwys",
-      "ext": "https://vip.wwgz.cn:5200"
-    },
-    {
-      "key": "三六零",
-      "name": "💡三六｜视频",
-      "type": 3,
-      "api": "csp_SP360"
-    },
-    {
-      "key": "金牌影视",
-      "name": "💡金牌｜影视",
-      "type": 3,
-      "api": "csp_Jpys",
-      "ext": "https://www.sunnafh.com,https://m.sizhengxt.com,https://m.jiabaide.cn"
-    },
-    {
-      "key": "瓜子1影视",
-      "name": "💡瓜子｜影视",
-      "type": 3,
-      "api": "csp_Gz360",
-      "ext": {
-        "site": [
-          "https://sdapi.wjwyms.com",
-          "https://apinew.uozvr.com",
-          "https://api.w32z7vtd.com",
-          "https://apinew.qksov.com",
-          "https://apinew.qwepe.com",
-          "https://gzapi.45366fut.com",
-          "https://gzapi.n55zw7th.com",
-          "https://gzapi.tt9butrf.com",
-          "https://gzapi.unggfd5u.com"
-        ]
-      }
-    },
-
-
-
-
-
-
-
-
-
-
 
 
 
@@ -622,7 +528,7 @@
       "filterable": 0
     },
     {
-      "key": "南瓜视频APP",
+ "key": "南瓜视频APP",
       "name": "👑南瓜丨影视",
       "type": 3,
       "api": "https://cdn.jsdmirror.com/gh/ouhaibo1980/tvbox2@main/js/llsp.min.js",
@@ -1645,6 +1551,70 @@
         "ratio": 1.597
       }
     },
+ {
+      "key": "config",
+      "name": "🐲配置｜中心",
+      "type": 3,
+      "jar": "https://ncstatic-file.clewm.net/rsrc/2026/1231/19/379f3bc8526844999c76a494b3798459.jpg;md5;1099425fce70d282c43f0be3e6850896",
+      "api": "csp_Config",
+      "searchable": 0
+    },
+    {
+      "key": "配置123中心",
+      "name": "❤配置｜中心",
+      "type": 3,
+      "api": "csp_Config",
+      "searchable": 0,
+      "changeable": 0,
+      "jar": "https://ncstatic-file.clewm.net/rsrc/2026/1231/19/f9e71f4d7f974e5295efb46191a7250b.jpg;md5;fce6ae2b1941af004b816f8854bf2042",
+      "style": {
+        "type": "rect",
+        "ratio": 1.597
+      }
+    },
+    {
+      "key": "csp_wogg1",
+      "name": "🐲玩偶｜4K弹幕",
+      "type": 3,
+      "changeable": "0",
+      "api": "csp_Duopan",
+      "filterable": 1,
+      "jar": "https://ncstatic-file.clewm.net/rsrc/2026/1231/19/379f3bc8526844999c76a494b3798459.jpg;md5;1099425fce70d282c43f0be3e6850896",
+      "ext": {
+        "site_urls": [
+          "https://woog.nxog.eu.org",
+          "https://ogwo.nxog.eu.org",
+          "https://woog.nxog.fun",
+          "https://woog.430520.xyz",
+          "https://ogk0.nxog.eu.org"
+        ],
+        "url_key": "wogg1",
+        "threadinfo": {
+          "chunksize": 443,
+          "threads": 16
+        }
+      }
+    },
+    {
+      "key": "夸快夸快",
+      "name": "❤八零｜4K弹幕",
+      "type": 3,
+      "api": "csp_PanWebShare",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "changeable": 1,
+      "jar": "https://ncstatic-file.clewm.net/rsrc/2026/1231/19/f9e71f4d7f974e5295efb46191a7250b.jpg;md5;fce6ae2b1941af004b816f8854bf2042",
+      "ext": {
+        "site": [
+          "https://ogkk.nxog.eu.org",
+          "https://ogk0.nxog.eu.org",
+          "https://ogkk.nxog.fun",
+          "https://ogkk.430520.xyz",
+          "https://ogwo.nxog.eu.org"
+        ]
+      }
+    },
     {
       "key": "️戏曲",
       "name": "🅰️戏曲┃哔哩",
@@ -2015,7 +1985,34 @@
       ]
     }
   ],
-
+  "lives": [
+   {
+      "name": "TV",
+      "type": 0,
+      "url": "https://raw.githubusercontent.com/iptviptv88/xx/refs/heads/main/tv.txt",
+      "playerType": 1,
+      "ua": "okhttp/3.15",
+      "epg": "https://v.morefun.cn/diyp/epg.php",
+      "logo": "https://epg.112114.xyz/logo/{name}.png"
+    },
+ {
+      "name": "新闻回播",
+      "type": 0,
+      "url": "http://stqznews.top/tv/tv.php",
+      "playerType": 1,
+      "ua": "okhttp/3.15",
+      "epg": "http://epg.112114.xyz/?ch={name}&date={date}",
+      "logo": "https://epg.112114.xyz/logo/{name}.png"
+    },
+    {
+      "name": "八仙",
+      "type": 0,
+      "url": "https://xn--cnq85d.nxog.top/m/tv/?ou=65",
+      "logo": "https://cdn.jsdmirror.com/gh/fanmingming/live@main/tv/{name}.png",
+      "playerType": 2,
+      "timeout": 10
+    }
+  ],
   "ijk": [
     {
       "group": "软解码",
