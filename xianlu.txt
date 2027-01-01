@@ -1,7 +1,7 @@
 {
 
 "spider": "https://play.iptv365.org/欧歌/spider.jar",
-"warningText"",
+"warningText""",
   "danmaku": "http://127.0.0.1:9978/proxy?do=danmaku&name={name}&episode={episode}",
 
  "lives": [
@@ -9,7 +9,7 @@
  {
       "name": "TV",
       "type": 0,
-      "url": "https://raw.githubusercontent.com/iptviptv88/xx/refs/heads/main/tv.txt",
+      "url": "https://raw.githubusercontent.com/iptviptv88/xx/refs/heads/main/tv",
       "playerType": 1,
       "ua": "okhttp/3.15",
       "epg": "https://v.morefun.cn/diyp/epg.php",
@@ -23,6 +23,14 @@
       "ua": "okhttp/3.15",
       "epg": "http://epg.112114.xyz/?ch={name}&date={date}",
       "logo": "https://epg.112114.xyz/logo/{name}.png"
+    },
+    {
+      "name": "八仙",
+      "type": 0,
+      "url": "https://xn--cnq85d.nxog.top/m/tv/?ou=65",
+      "logo": "https://cdn.jsdmirror.com/gh/fanmingming/live@main/tv/{name}.png",
+      "playerType": 2,
+      "timeout": 10
     }
   ],
 
@@ -2007,16 +2015,7 @@
       ]
     }
   ],
-  "lives": [
-    {
-      "name": "八仙",
-      "type": 0,
-      "url": "https://xn--cnq85d.nxog.top/m/tv/?ou=65",
-      "logo": "https://cdn.jsdmirror.com/gh/fanmingming/live@main/tv/{name}.png",
-      "playerType": 2,
-      "timeout": 10
-    }
-  ],
+
   "ijk": [
     {
       "group": "软解码",
