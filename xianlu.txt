@@ -1,7 +1,7 @@
 {
   "logo": "https://gimg0.baidu.com/gimg/app=2001&n=0&g=0n&fmt=jpeg&src=ogkk.nxog.fun/template/DYXS2/static/picture/play-logo.png",
   "spider": "https://ncstatic-file.clewm.net/rsrc/2026/1231/19/f9e71f4d7f974e5295efb46191a7250b.jpg;md5;fce6ae2b1941af004b816f8854bf2042",
-  "warningText": ":\n📢",
+  "warningText": "\n📢",
   "wallpaper": "http://127.0.0.1:9978/proxy?do=wallpaper",
   "danmaku": "http://127.0.0.1:9978/proxy?do=danmaku&name={name}&episode={episode}",
   "sites": [
@@ -14,7 +14,7 @@
     },
     {
       "key": "豆瓣1",
-      "name": "📢❤豆瓣热播❤",
+      "name": "📢豆瓣丨热播",
       "type": 3,
       "api": "csp_Douban",
       "searchable": 0
@@ -32,7 +32,7 @@
         "url": "http://v.rbotv.cn"
       }
     },
-{"key":"体育直播","name":"体育直播","type":3,"api":"csp_SportsLive","searchable":0,"changeable":0,"style":{"type":"list"},"ext":{"88kanqiu":"https://www.88kanqiu.la","bingchaPass":"bingcha1130"},"jar":"https://raw.giteeusercontent.com/gao410940747/tb/raw/master/jar/gs.jar"},
+{"key":"💡体育丨直播","name":"体育直播","type":3,"api":"csp_SportsLive","searchable":0,"changeable":0,"style":{"type":"list"},"ext":{"88kanqiu":"https://www.88kanqiu.la","bingchaPass":"bingcha1130"},"jar":"https://raw.giteeusercontent.com/gao410940747/tb/raw/master/jar/gs.jar"},
     {
       "key": "农民影视",
       "name": "💡农民｜影视",
@@ -1694,12 +1694,13 @@
       "logo": "https://epg.112114.xyz/logo/{name}.png"
     },
     {
-      "name": "八仙",
-      "type": 0,
-      "url": "https://xn--cnq85d.nxog.top/m/tv/?ou=65",
-      "logo": "https://cdn.jsdmirror.com/gh/fanmingming/live@main/tv/{name}.png",
-      "playerType": 2,
-      "timeout": 10
+      "name": "Gather「果」",
+      "type": 3,
+      "url": "https://down.nigx.cn/raw.githubusercontent.com/Kimentanm/aptv/master/m3u/iptv.m3u",
+      "epg": "https://material.1989.click/epg.xml.gz",
+      "ua": "okhttp/3.8.1",
+      "timeout": 10,
+      "playerType": 2
     }
   ],
   "ijk": [
