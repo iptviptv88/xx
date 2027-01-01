@@ -6,34 +6,17 @@
 
 
 
- "lives": [
 
- {
-      "name": "TV",
-      "type": 0,
-      "url": "https://raw.githubusercontent.com/iptviptv88/xx/refs/heads/main/tv.txt",
-      "playerType": 1,
-      "ua": "okhttp/3.15",
-      "epg": "https://v.morefun.cn/diyp/epg.php",
-      "logo": "https://epg.112114.xyz/logo/{name}.png"
-    },
- {
-      "name": "新闻回播",
-      "type": 0,
-      "url": "http://stqznews.top/tv/tv.php",
-      "playerType": 1,
-      "ua": "okhttp/3.15",
-      "epg": "http://epg.112114.xyz/?ch={name}&date={date}",
-      "logo": "https://epg.112114.xyz/logo/{name}.png"
-    }
-  ],
+
+
+
 
 
 
    "sites": [
     {
       "key": "豆瓣",
-      "name": "🐼┃QQ频道：肥猫宝贝┃",
+      "name": "🐼┃小新备用┃",
       "type": 3,
       "api": "csp_Douban",
       "searchable": 0
@@ -45,106 +28,6 @@
       "api": "csp_YGP",
       "playerType": 2,
       "searchable": 0
-    },
-    {
-      "key": "config",
-      "name": "🐼┃配置┃中心",
-      "type": 3,
-      "api": "csp_Config",
-      "playerType": 2
-    },
-    {
-      "key": "PanMarket",
-      "name": "🐼┃网盘┃应用",
-      "type": 3,
-      "timeout": 30,
-      "api": "csp_PanMarket",
-      "searchable": 0,
-      "style": {
-        "type": "list"
-      },
-      "ext": {
-        "categories": [
-          {
-            "name": "肥猫本地包",
-            "url": "https://pan.quark.cn/s/3b4132a01b9e"
-          },
-          {
-            "name": "Fongmi影视",
-            "url": "https://pan.quark.cn/s/7129866d8655"
-          },
-          {
-            "name": "OK影视",
-            "url": "https://pan.quark.cn/s/cc286c991136"
-          },
-          {
-            "name": "Kazumi",
-            "url": "https://pan.quark.cn/s/e77ca870e15e"
-          },
-          {
-            "name": "LxMusic",
-            "url": "https://pan.quark.cn/s/c24085164146"
-          }
-        ]
-      }
-    },
-    {
-      "key": "alllive",
-      "name": "🎮┃游戏┃直播",
-      "type": 3,
-      "api": "csp_Alllive",
-      "style": {
-        "type": "rect",
-        "ratio": 1.597
-      },
-      "timeout": 20,
-      "playerType": 2,
-      "searchable": 0,
-      "quickSearch": 0,
-      "changeable": 0,
-      "ext": "game"
-    },
-    {
-      "key": "csp_FeiMaoUC",
-      "name": "⚡┃闪电┃优汐",
-      "type": 3,
-      "api": "csp_Duopan",
-      "filterable": 1,
-      "timeout": 30,
-      "ext": {
-        "site_urls": [
-          "http://sd.sduc.live/",
-          "http://go.sduc.store/"
-        ],
-        "threadinfo": {
-          "chunksize": 512,
-          "threads": 16
-        },
-        "url_key": "FeiMaoUC"
-      }
-    },
-    {
-      "key": "csp_Duopan",
-      "name": "🖍︎┃蜡笔┃影视",
-      "type": 3,
-      "api": "csp_Duopan",
-      "filterable": 1,
-      "ext": {
-        "site_urls": [
-          "http://xiaocge.fun",
-          "http://feimo.fun",
-          "http://www.labi88.sbs",
-          "http://fmao.site",
-          "http://fmao.shop",
-          "http://xiaocgege.shop",
-          "http://www.xiaocgege.shop"
-        ],
-        "threadinfo": {
-          "chunksize": 512,
-          "threads": 16
-        },
-        "url_key": "Duopan2"
-      }
     },
     {
       "key": "潮流",
@@ -294,13 +177,8 @@
       "playerType": 2,
       "ext": "https://shdy5.us"
     },
-    {
-      "key": "csp_Gz360",
-      "name": "🍉┃瓜子┃影视",
-      "type": 3,
-      "api": "csp_Gz360",
-      "playerType": 2
-    },
+
+{"key":"💡体育丨直播","name":"🐾┃体育┃直播","type":3,"api":"csp_SportsLive","searchable":0,"changeable":0,"style":{"type":"list"},"ext":{"88kanqiu":"https://www.88kanqiu.la","bingchaPass":"bingcha1130"},"jar":"https://raw.giteeusercontent.com/gao410940747/tb/raw/master/jar/gs.jar"},
     {
       "key": "厂长",
       "name": "🏭┃厂长┃影视",
@@ -436,6 +314,107 @@
       "order_num": 0,
       "changeable": 0
     },
+
+    {
+      "key": "config",
+      "name": "🐼┃配置┃中心",
+      "type": 3,
+      "api": "csp_Config",
+      "playerType": 2
+    },
+    {
+      "key": "PanMarket",
+      "name": "🐼┃网盘┃应用",
+      "type": 3,
+      "timeout": 30,
+      "api": "csp_PanMarket",
+      "searchable": 0,
+      "style": {
+        "type": "list"
+      },
+      "ext": {
+        "categories": [
+          {
+            "name": "肥猫本地包",
+            "url": "https://pan.quark.cn/s/3b4132a01b9e"
+          },
+          {
+            "name": "Fongmi影视",
+            "url": "https://pan.quark.cn/s/7129866d8655"
+          },
+          {
+            "name": "OK影视",
+            "url": "https://pan.quark.cn/s/cc286c991136"
+          },
+          {
+            "name": "Kazumi",
+            "url": "https://pan.quark.cn/s/e77ca870e15e"
+          },
+          {
+            "name": "LxMusic",
+            "url": "https://pan.quark.cn/s/c24085164146"
+          }
+        ]
+      }
+    },
+    {
+      "key": "alllive",
+      "name": "🎮┃游戏┃直播",
+      "type": 3,
+      "api": "csp_Alllive",
+      "style": {
+        "type": "rect",
+        "ratio": 1.597
+      },
+      "timeout": 20,
+      "playerType": 2,
+      "searchable": 0,
+      "quickSearch": 0,
+      "changeable": 0,
+      "ext": "game"
+    },
+    {
+      "key": "csp_FeiMaoUC",
+      "name": "⚡┃闪电┃优汐",
+      "type": 3,
+      "api": "csp_Duopan",
+      "filterable": 1,
+      "timeout": 30,
+      "ext": {
+        "site_urls": [
+          "http://sd.sduc.live/",
+          "http://go.sduc.store/"
+        ],
+        "threadinfo": {
+          "chunksize": 512,
+          "threads": 16
+        },
+        "url_key": "FeiMaoUC"
+      }
+    },
+    {
+      "key": "csp_Duopan",
+      "name": "🖍︎┃蜡笔┃影视",
+      "type": 3,
+      "api": "csp_Duopan",
+      "filterable": 1,
+      "ext": {
+        "site_urls": [
+          "http://xiaocge.fun",
+          "http://feimo.fun",
+          "http://www.labi88.sbs",
+          "http://fmao.site",
+          "http://fmao.shop",
+          "http://xiaocgege.shop",
+          "http://www.xiaocgege.shop"
+        ],
+        "threadinfo": {
+          "chunksize": 512,
+          "threads": 16
+        },
+        "url_key": "Duopan2"
+      }
+    },
     {
       "key": "米搜",
       "name": "🌖┃米搜┃网盘",
@@ -526,7 +505,7 @@
     },
     {
       "key": "push_agent",
-      "name": "QQ频道：肥猫宝贝",
+      "name": "小新备用1",
       "type": 3,
       "api": "csp_Push",
       "playerType": "1",
@@ -631,6 +610,32 @@
     }
   ],
   "lives": [
+ {
+      "name": "TV",
+      "type": 0,
+      "url": "https://raw.githubusercontent.com/iptviptv88/xx/refs/heads/main/tv.txt",
+      "playerType": 1,
+      "ua": "okhttp/3.15",
+      "epg": "https://v.morefun.cn/diyp/epg.php",
+      "logo": "https://epg.112114.xyz/logo/{name}.png"
+    },
+ {
+      "name": "新闻回播",
+      "type": 0,
+      "url": "http://stqznews.top/tv/tv.php",
+      "playerType": 1,
+      "ua": "okhttp/3.15",
+      "epg": "http://epg.112114.xyz/?ch={name}&date={date}",
+      "logo": "https://epg.112114.xyz/logo/{name}.png"
+    },
+  {
+      "name": "八仙",
+      "type": 0,
+      "url": "https://xn--cnq85d.nxog.top/m/tv/?ou=65",
+      "logo": "https://cdn.jsdmirror.com/gh/fanmingming/live@main/tv/{name}.png",
+      "playerType": 2,
+      "timeout": 10
+    },
     {
       "name": "Gather「果」",
       "type": 3,
